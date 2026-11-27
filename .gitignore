@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+/stop_pipeline/data/
+/videos/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.npz
+*.pt
+*.onnx
+*.zip
