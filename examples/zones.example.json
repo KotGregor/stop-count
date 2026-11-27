@@ -1,0 +1,88 @@
+{
+  "reference_size": [
+    1920,
+    1080
+  ],
+  "waiting_area": [
+    [
+      640,
+      600
+    ],
+    [
+      1350,
+      600
+    ],
+    [
+      1640,
+      1050
+    ],
+    [
+      440,
+      1050
+    ]
+  ],
+  "approaches": {
+    "left_sidewalk": [
+      [
+        120,
+        600
+      ],
+      [
+        640,
+        600
+      ],
+      [
+        440,
+        1050
+      ],
+      [
+        120,
+        1050
+      ]
+    ]
+  },
+  "exclusion_areas": [
+    [
+      [
+        1700,
+        240
+      ],
+      [
+        1890,
+        240
+      ],
+      [
+        1890,
+        820
+      ],
+      [
+        1700,
+        820
+      ]
+    ]
+  ],
+  "bus_service_area": [
+    [
+      640,
+      500
+    ],
+    [
+      1350,
+      500
+    ],
+    [
+      1350,
+      590
+    ],
+    [
+      640,
+      590
+    ]
+  ],
+  "min_confidence": 0.3,
+  "min_area_at_reference": 2250,
+  "gap_seconds": 2.5,
+  "dwell_seconds": 8,
+  "confirmation_window_seconds": 25,
+  "smoothing_seconds": 2
+}
